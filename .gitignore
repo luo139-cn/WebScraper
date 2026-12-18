@@ -1,0 +1,33 @@
+# 构建产物
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+app/build/
+.cxx/
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# 本地配置（含签名密码等敏感信息）
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+
+# 日志与临时文件
+*.log
+*.tmp
